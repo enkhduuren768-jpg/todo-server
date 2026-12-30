@@ -4,7 +4,7 @@ import * as entrypoint from './src/index.ts' with { type: 'cf-worker' }
 export default defineConfig({
   worker: {
     name: 'todo-server',
-    compatibilityDate: '2026-12-17',
+    compatibilityDate: '2026-12-29',
     entrypoint,
     workersDev: true,
     previewUrls : false,
